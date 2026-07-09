@@ -1,0 +1,181 @@
+2026-07-09 04:02:23.229 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 04:02:23.313 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 04:02:23.380 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 04:02:24.426 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 04:03:17.509 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 04:03:17.593 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 04:03:17.659 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 04:03:18.554 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 04:10:52.872 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 04:10:56.633 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 04:10:56.716 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 04:10:56.783 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 04:10:57.364 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 04:16:20.469 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 04:16:23.893 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 04:16:23.976 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 04:16:24.040 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 04:16:24.429 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 05:32:28.089 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 05:32:28.177 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 05:32:28.262 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 05:32:28.284 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 05:32:28.408 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 05:32:28.517 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 05:32:30.511 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 05:35:51.763 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 05:35:57.277 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 05:35:57.356 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 05:35:57.440 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 05:35:57.463 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 05:35:57.588 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 05:35:57.697 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 05:35:58.169 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 05:36:18.969 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 05:36:25.654 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 05:36:25.732 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 05:36:25.819 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 05:36:25.843 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 05:36:25.965 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 05:36:26.070 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 05:36:26.825 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 06:58:32.487 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 06:58:32.592 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 06:58:32.684 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 06:58:32.711 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 06:58:32.853 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 06:58:32.961 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 06:58:33.348 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 07:18:21.560 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 07:18:24.416 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 07:18:24.428 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 07:18:24.435 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 07:18:24.440 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 07:18:24.522 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 07:18:24.619 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 07:18:24.650 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 07:18:24.778 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 07:18:24.911 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 07:18:25.381 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 07:20:40.379 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 07:20:41.494 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 07:20:44.217 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 07:20:44.231 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 07:20:44.240 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 07:20:44.247 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 07:20:44.327 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 07:20:44.413 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 07:20:44.437 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 07:20:44.557 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 07:20:44.660 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 07:20:45.135 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 07:55:49.550 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 07:55:52.085 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 07:55:52.096 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 07:55:52.103 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 07:55:52.109 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 07:55:52.185 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 07:55:52.284 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 07:55:52.305 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 07:55:52.424 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 07:55:52.522 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 07:55:53.219 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 08:13:29.209 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 08:13:35.168 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 08:13:39.288 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 08:13:39.302 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 08:13:39.310 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 08:13:39.316 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 08:13:39.391 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 08:13:39.473 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 08:13:39.503 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 08:13:39.624 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 08:13:39.728 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 08:13:40.720 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 08:55:48.650 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 08:55:49.797 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 08:55:51.203 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 08:55:51.217 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 08:55:51.226 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 08:55:51.233 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 08:55:51.313 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 08:55:51.404 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 08:55:51.431 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 08:55:51.557 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 08:55:51.675 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 08:55:52.116 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 08:57:50.166 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 08:57:52.142 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 08:57:52.153 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 08:57:52.161 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 08:57:52.167 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 08:57:52.245 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 08:57:52.330 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 08:57:52.352 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 08:57:52.475 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 08:57:52.577 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 08:57:53.030 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 08:59:03.009 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 08:59:04.580 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 08:59:04.590 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 08:59:04.596 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 08:59:04.601 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 08:59:04.689 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 08:59:04.756 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 08:59:04.775 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 08:59:04.857 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 08:59:04.922 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 08:59:05.484 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 09:48:55.604 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 09:48:58.017 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 09:48:58.029 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 09:48:58.037 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 09:48:58.043 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 09:48:58.131 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 09:48:58.216 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 09:48:58.238 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 09:48:58.354 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 09:48:58.467 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 09:48:58.922 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 09:49:17.121 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 09:49:18.158 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 09:49:19.026 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 09:49:19.035 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 09:49:19.042 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 09:49:19.048 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 09:49:19.125 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 09:49:19.197 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 09:49:19.214 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 09:49:19.295 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 09:49:19.364 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 09:49:19.738 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-09 09:53:20.519 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-09 09:53:21.613 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-09 09:53:22.560 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-09 09:53:22.572 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
+2026-07-09 09:53:22.580 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
+2026-07-09 09:53:22.586 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-09 09:53:22.662 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-09 09:53:22.745 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-09 09:53:22.771 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-09 09:53:22.892 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-09 09:53:22.996 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-09 09:53:23.373 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
