@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- status="WARN" controls Log4j2's internal logging. monitorInterval checks for file changes every 30 seconds. -->
+<Configuration status="WARN" monitorInterval="30">
+
+    <!-- Define reusable properties -->
+    <Properties>
+        <!-- The format of the log messages -->
+        <Property name="LOG_PATTERN">%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n</Property>
+        <!-- Directory where log files will be saved -->
+        <Property name="LOG_DIR">./logs</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- 1. Console Appender: Outputs logs to the terminal/IDE console -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+        </Console>
+
+        <!-- 2. Rolling File Appender: Outputs logs to a file and rotates it based on size/time -->
+        <RollingFile name="RollingFile"
+                     fileName="${LOG_DIR}/application.log"
+                     filePattern="${LOG_DIR}/application-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <Policies>
+                <!-- Roll over every day -->
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <!-- Roll over if file exceeds 10 MB -->
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+            </Policies>
+            <!-- Keep a maximum of 30 rolled-over log files -->
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <!-- 1. Application Specific Logger:
+             Set to DEBUG for your own code so you can see detailed test/execution steps -->
+        <Logger name="com.yourcompany.yourproject" level="DEBUG" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+        </Logger>
+
+        <!-- 2. Root Logger:
+             Catches everything else (like third-party libraries). Set to INFO to avoid console spam. -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+        </Root>
+    </Loggers>
+
+</Configuration>
