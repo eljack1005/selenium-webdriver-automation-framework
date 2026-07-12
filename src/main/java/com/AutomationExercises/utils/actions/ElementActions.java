@@ -1,6 +1,7 @@
-package com.BlazeDemo.utils;
+package com.AutomationExercises.utils.actions;
 
-import org.apache.logging.log4j.LogManager;
+import com.AutomationExercises.utils.WaitManager;
+import com.AutomationExercises.utils.logs.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.*;
 import org.openqa.selenium.interactions.Actions;

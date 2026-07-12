@@ -1,181 +1,183 @@
-2026-07-09 04:02:23.229 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 04:02:23.313 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 04:02:23.380 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 04:02:24.426 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 04:03:17.509 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 04:03:17.593 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 04:03:17.659 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 04:03:18.554 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 04:10:52.872 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-07-10 05:50:45.048 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-10 05:50:47.282 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-10 05:50:47.289 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
+2026-07-10 05:50:47.294 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
+2026-07-10 05:50:47.298 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-10 05:50:47.360 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-10 05:50:47.420 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-10 05:50:47.436 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-10 05:50:47.529 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-10 05:50:47.602 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-10 05:50:49.313 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-10 05:53:50.406 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-10 05:54:04.923 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-10 05:54:04.930 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
+2026-07-10 05:54:04.934 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
+2026-07-10 05:54:04.939 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-10 05:54:04.991 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-10 05:54:05.044 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-10 05:54:05.058 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-10 05:54:05.143 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-10 05:54:05.215 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-10 05:54:08.465 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-10 06:34:44.531 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-10 06:35:16.867 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-10 06:35:16.874 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
+2026-07-10 06:35:16.879 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
+2026-07-10 06:35:16.884 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-10 06:35:16.934 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-10 06:35:16.982 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-10 06:35:16.995 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-10 06:35:17.068 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-10 06:35:17.128 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-10 06:35:20.260 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-10 06:35:20.625 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 06:35:20.660 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 06:35:20.699 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
+2026-07-10 06:35:20.710 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
+2026-07-10 06:35:20.713 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
+2026-07-10 06:35:20.728 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
+2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
+2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 07:25:20.967 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-10 07:25:26.526 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-10 07:25:26.533 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
+2026-07-10 07:25:26.537 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
+2026-07-10 07:25:26.541 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-10 07:25:26.593 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-10 07:25:26.667 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-10 07:25:26.684 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-10 07:25:26.762 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-10 07:25:26.832 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-10 07:25:27.731 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-10 07:25:28.144 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 07:25:28.190 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 07:25:28.234 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
+2026-07-10 07:25:28.246 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
+2026-07-10 07:25:28.251 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
+2026-07-10 07:25:28.267 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
+2026-07-10 07:25:28.271 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 07:25:28.271 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
+2026-07-10 07:25:28.272 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 07:25:28.272 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 07:25:28.272 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 07:25:28.276 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-10 07:25:28.280 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching strings | Expected: [hello] | Actual: [hello]
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Compare matching strings | Expected: [hello], Actual: [hello]
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching integers | Expected: [42] | Actual: [42]
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Compare matching integers | Expected: [42], Actual: [42]
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Condition is true
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Condition is true
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Verify False | Message: Condition is false
+2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Condition is false
+2026-07-10 07:25:28.290 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
+2026-07-10 07:25:28.290 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
+2026-07-10 07:25:28.291 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
+2026-07-10 07:25:28.291 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
+2026-07-10 07:25:28.291 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is false
+2026-07-10 07:25:28.291 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
+2026-07-10 07:25:28.291 [main] INFO  com.myframework.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
+2026-07-10 07:25:28.291 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL: Soft verifications failed!
+The following asserts failed:
+	[Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo],
+	[Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10],
+	[Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
+2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching strings | Expected: [softText] | Actual: [softText]
+2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching strings | Expected: [softText], Actual: [softText]
+2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching integers | Expected: [100] | Actual: [100]
+2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching integers | Expected: [100], Actual: [100]
+2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is true
+2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS (Soft): Condition is true
+2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
+2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: All soft verifications passed successfully.
+2026-07-10 08:59:02.031 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
+2026-07-10 08:59:06.484 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
+2026-07-10 08:59:06.494 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
+2026-07-10 08:59:06.498 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Verify page title is BlazeDemo | Expected: [BlazeDemo] | Actual: [BlazeDemo]
+2026-07-10 08:59:06.499 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify page title is BlazeDemo | Expected: [BlazeDemo], Actual: [BlazeDemo]
+2026-07-10 08:59:06.499 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
+2026-07-10 08:59:06.503 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify URL contains blazedemo.com
+2026-07-10 08:59:06.503 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify URL contains blazedemo.com
+2026-07-10 08:59:06.504 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
+2026-07-10 08:59:06.564 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Verify default departure city is Paris | Expected: [Paris] | Actual: [Paris]
+2026-07-10 08:59:06.565 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify default departure city is Paris | Expected: [Paris], Actual: [Paris]
+2026-07-10 08:59:06.565 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
+2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify Boston is in departure cities list
+2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify Boston is in departure cities list
+2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify San Diego is in departure cities list
+2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify San Diego is in departure cities list
+2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
+2026-07-10 08:59:06.628 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify False | Message: Verify 'fromPort' dropdown is not multi-select
+2026-07-10 08:59:06.628 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify 'fromPort' dropdown is not multi-select
+2026-07-10 08:59:06.629 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
+2026-07-10 08:59:06.699 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
+2026-07-10 08:59:06.762 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
+2026-07-10 08:59:07.165 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify redirection to reserve.php page
+2026-07-10 08:59:07.165 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify redirection to reserve.php page
+2026-07-10 08:59:07.166 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-10 08:59:07.186 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify flights search result page heading contains correct cities
+2026-07-10 08:59:07.186 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify flights search result page heading contains correct cities
+2026-07-10 08:59:07.575 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 08:59:07.613 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 08:59:07.655 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
+2026-07-10 08:59:07.667 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
+2026-07-10 08:59:07.671 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
+2026-07-10 08:59:07.684 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
+2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
+2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 08:59:07.690 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 08:59:07.693 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-10 08:59:07.694 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching strings | Expected: [hello] | Actual: [hello]
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Compare matching strings | Expected: [hello], Actual: [hello]
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching integers | Expected: [42] | Actual: [42]
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Compare matching integers | Expected: [42], Actual: [42]
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Condition is true
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Condition is true
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify False | Message: Condition is false
+2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Condition is false
+2026-07-10 08:59:07.702 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
+2026-07-10 08:59:07.702 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
+2026-07-10 08:59:07.703 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
+2026-07-10 08:59:07.703 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
+2026-07-10 08:59:07.703 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is false
+2026-07-10 08:59:07.703 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
+2026-07-10 08:59:07.703 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
+2026-07-10 08:59:07.703 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: Soft verifications failed!
+The following asserts failed:
+	[Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo],
+	[Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10],
+	[Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching strings | Expected: [softText] | Actual: [softText]
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching strings | Expected: [softText], Actual: [softText]
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching integers | Expected: [100] | Actual: [100]
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching integers | Expected: [100], Actual: [100]
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is true
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS (Soft): Condition is true
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
+2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: All soft verifications passed successfully.
+2026-07-10 10:07:53.147 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
   C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
 
-2026-07-09 04:10:56.633 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 04:10:56.716 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 04:10:56.783 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 04:10:57.364 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 04:16:20.469 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-07-10 10:07:53.475 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 10:07:53.528 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
+2026-07-10 10:07:53.606 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
+2026-07-10 10:07:53.621 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
+2026-07-10 10:07:53.625 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
+2026-07-10 10:07:53.639 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
+2026-07-10 10:07:53.644 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
+2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
+2026-07-10 10:08:06.524 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
   C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
 
-2026-07-09 04:16:23.893 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 04:16:23.976 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 04:16:24.040 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 04:16:24.429 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 05:32:28.089 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 05:32:28.177 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 05:32:28.262 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 05:32:28.284 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 05:32:28.408 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 05:32:28.517 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 05:32:30.511 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 05:35:51.763 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 05:35:57.277 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 05:35:57.356 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 05:35:57.440 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 05:35:57.463 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 05:35:57.588 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 05:35:57.697 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 05:35:58.169 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 05:36:18.969 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 05:36:25.654 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 05:36:25.732 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 05:36:25.819 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 05:36:25.843 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 05:36:25.965 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 05:36:26.070 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 05:36:26.825 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 06:58:32.487 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 06:58:32.592 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 06:58:32.684 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 06:58:32.711 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 06:58:32.853 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 06:58:32.961 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 06:58:33.348 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 07:18:21.560 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 07:18:24.416 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 07:18:24.428 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 07:18:24.435 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 07:18:24.440 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 07:18:24.522 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 07:18:24.619 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 07:18:24.650 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 07:18:24.778 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 07:18:24.911 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 07:18:25.381 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 07:20:40.379 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 07:20:41.494 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 07:20:44.217 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 07:20:44.231 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 07:20:44.240 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 07:20:44.247 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 07:20:44.327 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 07:20:44.413 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 07:20:44.437 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 07:20:44.557 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 07:20:44.660 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 07:20:45.135 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 07:55:49.550 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 07:55:52.085 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 07:55:52.096 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 07:55:52.103 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 07:55:52.109 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 07:55:52.185 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 07:55:52.284 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 07:55:52.305 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 07:55:52.424 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 07:55:52.522 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 07:55:53.219 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 08:13:29.209 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 08:13:35.168 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 08:13:39.288 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 08:13:39.302 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 08:13:39.310 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 08:13:39.316 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 08:13:39.391 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 08:13:39.473 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 08:13:39.503 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 08:13:39.624 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 08:13:39.728 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 08:13:40.720 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 08:55:48.650 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 08:55:49.797 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 08:55:51.203 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 08:55:51.217 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 08:55:51.226 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 08:55:51.233 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 08:55:51.313 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 08:55:51.404 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 08:55:51.431 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 08:55:51.557 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 08:55:51.675 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 08:55:52.116 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 08:57:50.166 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 08:57:52.142 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 08:57:52.153 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 08:57:52.161 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 08:57:52.167 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 08:57:52.245 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 08:57:52.330 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 08:57:52.352 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 08:57:52.475 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 08:57:52.577 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 08:57:53.030 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 08:59:03.009 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 08:59:04.580 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 08:59:04.590 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 08:59:04.596 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 08:59:04.601 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 08:59:04.689 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 08:59:04.756 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 08:59:04.775 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 08:59:04.857 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 08:59:04.922 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 08:59:05.484 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 09:48:55.604 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 09:48:58.017 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 09:48:58.029 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 09:48:58.037 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 09:48:58.043 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 09:48:58.131 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 09:48:58.216 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 09:48:58.238 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 09:48:58.354 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 09:48:58.467 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 09:48:58.922 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 09:49:17.121 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 09:49:18.158 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 09:49:19.026 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 09:49:19.035 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 09:49:19.042 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 09:49:19.048 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 09:49:19.125 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 09:49:19.197 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 09:49:19.214 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 09:49:19.295 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 09:49:19.364 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 09:49:19.738 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-09 09:53:20.519 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
-
-2026-07-09 09:53:21.613 [main] INFO  com.BlazeDemo.utils.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-09 09:53:22.560 [main] INFO  com.BlazeDemo.utils.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-09 09:53:22.572 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving page title
-2026-07-09 09:53:22.580 [main] INFO  com.BlazeDemo.utils.BrowserActions - Retrieving current URL
-2026-07-09 09:53:22.586 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-09 09:53:22.662 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-09 09:53:22.745 [main] INFO  com.BlazeDemo.utils.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-09 09:53:22.771 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-09 09:53:22.892 [main] INFO  com.BlazeDemo.utils.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-09 09:53:22.996 [main] INFO  com.BlazeDemo.utils.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-09 09:53:23.373 [main] INFO  com.BlazeDemo.utils.ElementActions - Getting text from element located by: By.tagName: h3
+2026-07-10 10:08:06.574 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-10 10:08:06.577 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]

@@ -1,4 +1,4 @@
-package com.BlazeDemo.utils;
+package com.AutomationExercises.utils.exceptions;
 
 /**
  * Custom unchecked exception class to represent framework-specific execution errors.

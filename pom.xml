@@ -85,8 +85,6 @@
 
             <artifactId>allure-testng</artifactId>
 
-            <scope>test</scope>
-
         </dependency>
 
 
@@ -112,8 +110,6 @@
             <artifactId>testng</artifactId>
 
             <version>7.12.0</version>
-
-            <scope>test</scope>
 
         </dependency>
 
@@ -153,6 +149,24 @@
 
             <version>${log4j.version}</version>
 
+        </dependency>
+
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>2.18.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi</artifactId>
+            <version>5.3.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.3.0</version>
         </dependency>
 
     </dependencies>

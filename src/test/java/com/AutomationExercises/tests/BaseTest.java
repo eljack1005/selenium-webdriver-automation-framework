@@ -1,10 +1,11 @@
-package com.BlazeDemo.tests;
+package com.AutomationExercises.tests;
 
-import com.BlazeDemo.drivers.BrowserType;
-import com.BlazeDemo.drivers.DriverFactory;
-import com.BlazeDemo.drivers.DriverManager;
-import com.BlazeDemo.utils.BrowserActions;
-import com.BlazeDemo.utils.ElementActions;
+import com.AutomationExercises.drivers.BrowserType;
+import com.AutomationExercises.drivers.DriverFactory;
+import com.AutomationExercises.drivers.DriverManager;
+import com.AutomationExercises.utils.actions.BrowserActions;
+import com.AutomationExercises.utils.actions.ElementActions;
+import com.AutomationExercises.utils.logs.LogManager;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
@@ -39,7 +40,7 @@ public class BaseTest {
                 driver.quit();
             } catch (Exception e) {
                 // Log and swallow exception during cleanup to prevent hiding original test failures
-                org.apache.logging.log4j.LogManager.getLogger(BaseTest.class)
+                LogManager.getLogger(BaseTest.class)
                     .error("Exception during WebDriver teardown: {}", e.getMessage(), e);
             }
         }

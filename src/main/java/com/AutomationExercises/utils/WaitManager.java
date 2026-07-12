@@ -1,5 +1,6 @@
-package com.BlazeDemo.utils;
+package com.AutomationExercises.utils;
 
+import com.AutomationExercises.utils.exceptions.FrameworkException;
 import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -27,6 +28,7 @@ public class WaitManager {
 
     private WebDriverWait getWait(Duration timeout) {
         WebDriverWait wait = new WebDriverWait(driver, timeout);
+        // to handle React or Angular reload or update the DOM at the same time
         wait.ignoring(NoSuchElementException.class);
         wait.ignoring(StaleElementReferenceException.class);
         return wait;

@@ -1,4 +1,4 @@
-package com.BlazeDemo.drivers;
+package com.AutomationExercises.drivers;
 
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeOptions;
