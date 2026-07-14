@@ -16,18 +16,22 @@ import java.util.function.Supplier;
 public class WaitManager {
     private final WebDriver driver;
     private final Duration defaultTimeout;
+    private final Duration pollingInterval;
 
     public WaitManager(WebDriver driver) {
-        this(driver, Duration.ofSeconds(10));
+        this.driver = driver;
+        this.defaultTimeout = Duration.ofSeconds(ConfigManager.getIntProperty("default.explicit.wait.seconds"));
+        this.pollingInterval = Duration.ofMillis(ConfigManager.getIntProperty("polling.interval.milliseconds"));
     }
 
     public WaitManager(WebDriver driver, Duration defaultTimeout) {
         this.driver = driver;
         this.defaultTimeout = defaultTimeout;
+        this.pollingInterval = Duration.ofMillis(ConfigManager.getIntProperty("polling.interval.milliseconds"));
     }
 
     private WebDriverWait getWait(Duration timeout) {
-        WebDriverWait wait = new WebDriverWait(driver, timeout);
+        WebDriverWait wait = new WebDriverWait(driver, timeout, pollingInterval);
         // to handle React or Angular reload or update the DOM at the same time
         wait.ignoring(NoSuchElementException.class);
         wait.ignoring(StaleElementReferenceException.class);

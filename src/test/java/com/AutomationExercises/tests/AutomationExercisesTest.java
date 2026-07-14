@@ -5,10 +5,10 @@ import com.AutomationExercises.validation.VerificationHelper;
 import org.testng.annotations.Test;
 import java.util.List;
 
-public class BlazeDemoTest extends BaseTest {
+public class AutomationExercisesTest extends BaseTest {
 
     @Test
-    public void testBlazeDemoNavigationAndSearch() {
+    public void testAutomationExercisesNavigationAndSearch() {
         // Use BrowserActions to navigate
         browser.navigateTo("https://blazedemo.com");
         

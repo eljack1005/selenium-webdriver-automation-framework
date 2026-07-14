@@ -1,183 +1,66 @@
-2026-07-10 05:50:45.048 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-10 05:50:47.282 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-10 05:50:47.289 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
-2026-07-10 05:50:47.294 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
-2026-07-10 05:50:47.298 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-10 05:50:47.360 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-10 05:50:47.420 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-10 05:50:47.436 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-10 05:50:47.529 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-10 05:50:47.602 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-10 05:50:49.313 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-10 05:53:50.406 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-10 05:54:04.923 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-10 05:54:04.930 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
-2026-07-10 05:54:04.934 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
-2026-07-10 05:54:04.939 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-10 05:54:04.991 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-10 05:54:05.044 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-10 05:54:05.058 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-10 05:54:05.143 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-10 05:54:05.215 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-10 05:54:08.465 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-10 06:34:44.531 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-10 06:35:16.867 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-10 06:35:16.874 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
-2026-07-10 06:35:16.879 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
-2026-07-10 06:35:16.884 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-10 06:35:16.934 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-10 06:35:16.982 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-10 06:35:16.995 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-10 06:35:17.068 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-10 06:35:17.128 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-10 06:35:20.260 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-10 06:35:20.625 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 06:35:20.660 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 06:35:20.699 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
-2026-07-10 06:35:20.710 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
-2026-07-10 06:35:20.713 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
-2026-07-10 06:35:20.728 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
-2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
-2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 06:35:20.732 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 07:25:20.967 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-10 07:25:26.526 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-10 07:25:26.533 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
-2026-07-10 07:25:26.537 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
-2026-07-10 07:25:26.541 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-10 07:25:26.593 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-10 07:25:26.667 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-10 07:25:26.684 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-10 07:25:26.762 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-10 07:25:26.832 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-10 07:25:27.731 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-10 07:25:28.144 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 07:25:28.190 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 07:25:28.234 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
-2026-07-10 07:25:28.246 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
-2026-07-10 07:25:28.251 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
-2026-07-10 07:25:28.267 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
-2026-07-10 07:25:28.271 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 07:25:28.271 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
-2026-07-10 07:25:28.272 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 07:25:28.272 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 07:25:28.272 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 07:25:28.276 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
-2026-07-10 07:25:28.280 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching strings | Expected: [hello] | Actual: [hello]
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Compare matching strings | Expected: [hello], Actual: [hello]
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching integers | Expected: [42] | Actual: [42]
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Compare matching integers | Expected: [42], Actual: [42]
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Condition is true
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Condition is true
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Verification Attempt] | Verify False | Message: Condition is false
-2026-07-10 07:25:28.284 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: Condition is false
-2026-07-10 07:25:28.290 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
-2026-07-10 07:25:28.290 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
-2026-07-10 07:25:28.291 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
-2026-07-10 07:25:28.291 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
-2026-07-10 07:25:28.291 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is false
-2026-07-10 07:25:28.291 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
-2026-07-10 07:25:28.291 [main] INFO  com.myframework.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
-2026-07-10 07:25:28.291 [main] ERROR com.myframework.validation.AbstractVerificationHelper - ❌ FAIL: Soft verifications failed!
-The following asserts failed:
-	[Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo],
-	[Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10],
-	[Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
-2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching strings | Expected: [softText] | Actual: [softText]
-2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching strings | Expected: [softText], Actual: [softText]
-2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching integers | Expected: [100] | Actual: [100]
-2026-07-10 07:25:28.294 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching integers | Expected: [100], Actual: [100]
-2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is true
-2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS (Soft): Condition is true
-2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
-2026-07-10 07:25:28.295 [main] INFO  com.myframework.validation.AbstractVerificationHelper - ✅ PASS: All soft verifications passed successfully.
-2026-07-10 08:59:02.031 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Navigating to URL: https://blazedemo.com
-2026-07-10 08:59:06.484 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Synchronizing page state (document.readyState == 'complete')
-2026-07-10 08:59:06.494 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving page title
-2026-07-10 08:59:06.498 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Verify page title is BlazeDemo | Expected: [BlazeDemo] | Actual: [BlazeDemo]
-2026-07-10 08:59:06.499 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify page title is BlazeDemo | Expected: [BlazeDemo], Actual: [BlazeDemo]
-2026-07-10 08:59:06.499 [main] INFO  com.AutomationExercises.utils.actions.BrowserActions - Retrieving current URL
-2026-07-10 08:59:06.503 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify URL contains blazedemo.com
-2026-07-10 08:59:06.503 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify URL contains blazedemo.com
-2026-07-10 08:59:06.504 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting selected option text from dropdown located by: By.name: fromPort
-2026-07-10 08:59:06.564 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Verify default departure city is Paris | Expected: [Paris] | Actual: [Paris]
-2026-07-10 08:59:06.565 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify default departure city is Paris | Expected: [Paris], Actual: [Paris]
-2026-07-10 08:59:06.565 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting all option texts from dropdown located by: By.name: fromPort
-2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify Boston is in departure cities list
-2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify Boston is in departure cities list
-2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify San Diego is in departure cities list
-2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify San Diego is in departure cities list
-2026-07-10 08:59:06.614 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Checking if dropdown located by By.name: fromPort is multi-select
-2026-07-10 08:59:06.628 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify False | Message: Verify 'fromPort' dropdown is not multi-select
-2026-07-10 08:59:06.628 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify 'fromPort' dropdown is not multi-select
-2026-07-10 08:59:06.629 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'Boston' from dropdown located by: By.name: fromPort
-2026-07-10 08:59:06.699 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Selecting option 'London' from dropdown located by: By.name: toPort
-2026-07-10 08:59:06.762 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Clicking element located by: By.xpath: //input[@type='submit']
-2026-07-10 08:59:07.165 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify redirection to reserve.php page
-2026-07-10 08:59:07.165 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify redirection to reserve.php page
-2026-07-10 08:59:07.166 [main] INFO  com.AutomationExercises.utils.actions.ElementActions - Getting text from element located by: By.tagName: h3
-2026-07-10 08:59:07.186 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Verify flights search result page heading contains correct cities
-2026-07-10 08:59:07.186 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Verify flights search result page heading contains correct cities
-2026-07-10 08:59:07.575 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 08:59:07.613 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 08:59:07.655 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
-2026-07-10 08:59:07.667 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
-2026-07-10 08:59:07.671 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
-2026-07-10 08:59:07.684 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
-2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
-2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 08:59:07.689 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 08:59:07.690 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 08:59:07.693 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
-2026-07-10 08:59:07.694 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching strings | Expected: [hello] | Actual: [hello]
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Compare matching strings | Expected: [hello], Actual: [hello]
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare matching integers | Expected: [42] | Actual: [42]
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Compare matching integers | Expected: [42], Actual: [42]
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify True | Message: Condition is true
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Condition is true
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Verify False | Message: Condition is false
-2026-07-10 08:59:07.697 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: Condition is false
-2026-07-10 08:59:07.702 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
-2026-07-10 08:59:07.702 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo]
-2026-07-10 08:59:07.703 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
-2026-07-10 08:59:07.703 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10]
-2026-07-10 08:59:07.703 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is false
-2026-07-10 08:59:07.703 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL (Soft): [Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
-2026-07-10 08:59:07.703 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
-2026-07-10 08:59:07.703 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: Soft verifications failed!
-The following asserts failed:
-	[Verification Failed] | Message: Compare non-matching strings | Expected: [bar] | Actual: [foo],
-	[Verification Failed] | Message: Compare non-matching integers | Expected: [20] | Actual: [10],
-	[Verification Failed] | Message: Condition is false | Expected: [true] | Actual: [false]
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching strings | Expected: [softText] | Actual: [softText]
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching strings | Expected: [softText], Actual: [softText]
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Message: Compare matching integers | Expected: [100] | Actual: [100]
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS (Soft): Compare matching integers | Expected: [100], Actual: [100]
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Soft Verification Attempt] | Verify True | Message: Condition is true
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS (Soft): Condition is true
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - Triggering verifyAll() to assert all accumulated soft verifications...
-2026-07-10 08:59:07.706 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - ✅ PASS: All soft verifications passed successfully.
-2026-07-10 10:07:53.147 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-07-14 10:45:33.715 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
   C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
 
-2026-07-10 10:07:53.475 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Accessing Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 10:07:53.528 [main] INFO  com.AutomationExercises.utils.datareaders.ExcelReader - Successfully read 2 data rows from Excel file: src/test/resources/testdata/test_data.xlsx, sheet: UserData
-2026-07-10 10:07:53.606 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for List<Map> conversion: src/test/resources/testdata/users.json
-2026-07-10 10:07:53.621 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to List<Map>: src/test/resources/testdata/users.json
-2026-07-10 10:07:53.625 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Accessing JSON file for POJO conversion: src/test/resources/testdata/user.json
-2026-07-10 10:07:53.639 [main] INFO  com.AutomationExercises.utils.datareaders.JsonReader - Successfully read and parsed JSON file to POJO: src/test/resources/testdata/user.json
-2026-07-10 10:07:53.644 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Successfully read and cached properties file: src/test/resources/testdata/config.properties
-2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 10:07:53.645 [main] INFO  com.AutomationExercises.utils.datareaders.PropertiesReader - Accessing properties file at: src/test/resources/testdata/config.properties
-2026-07-10 10:08:06.524 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+2026-07-14 10:45:33.794 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:45:33.797 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:47:43.606 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
   C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
 
-2026-07-10 10:08:06.574 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
-2026-07-10 10:08:06.577 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:47:43.651 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:47:43.653 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:47:59.197 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-14 10:47:59.243 [main] INFO  com.AutomationExercises.validation.AbstractVerificationHelper - [Verification Attempt] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:47:59.244 [main] ERROR com.AutomationExercises.validation.AbstractVerificationHelper - ❌ FAIL: [Verification Failed] | Message: Compare non-matching strings | Expected: [expectedVal] | Actual: [actualVal]
+2026-07-14 10:48:13.746 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Jack\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+2026-07-14 10:48:13.795 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - Initializing Allure Report compilation...
+2026-07-14 10:48:13.796 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - Starting ProcessBuilder for goal: 'allure:report' with command: cmd.exe /c mvn allure:report
+2026-07-14 10:48:14.720 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Scanning for projects...
+2026-07-14 10:48:14.810 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] 
+2026-07-14 10:48:14.810 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] --------------------------< org.example:TAF >---------------------------
+2026-07-14 10:48:14.810 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Building TAF 1.0-SNAPSHOT
+2026-07-14 10:48:14.810 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO]   from pom.xml
+2026-07-14 10:48:14.810 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] --------------------------------[ jar ]---------------------------------
+2026-07-14 10:48:14.815 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] 
+2026-07-14 10:48:14.815 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] --- allure:2.12.0:report (default-cli) @ TAF ---
+2026-07-14 10:48:15.583 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Allure installation directory C:\Users\Jack\IdeaProjects\TAF/.allure
+2026-07-14 10:48:15.583 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Try to finding out allure 2.24.0
+2026-07-14 10:48:15.583 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Generate Allure report (report) with version 2.24.0
+2026-07-14 10:48:15.583 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Generate Allure report to C:\Users\Jack\IdeaProjects\TAF\target\site/allure-maven-plugin
+2026-07-14 10:48:15.584 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Found results directory C:\Users\Jack\IdeaProjects\TAF\target\allure-results
+2026-07-14 10:48:15.592 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Can't find information about categories
+2026-07-14 10:48:15.663 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Generate report to C:\Users\Jack\IdeaProjects\TAF\target\site\allure-maven-plugin
+2026-07-14 10:48:23.876 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] Report successfully generated to C:\Users\Jack\IdeaProjects\TAF\target\site\allure-maven-plugin
+2026-07-14 10:48:23.897 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Report generated successfully.
+2026-07-14 10:48:23.966 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] ------------------------------------------------------------------------
+2026-07-14 10:48:23.966 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] BUILD SUCCESS
+2026-07-14 10:48:23.966 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] ------------------------------------------------------------------------
+2026-07-14 10:48:23.967 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Total time:  9.263 s
+2026-07-14 10:48:23.967 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] Finished at: 2026-07-14T10:48:23+03:00
+2026-07-14 10:48:23.967 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Report Output] [INFO] ------------------------------------------------------------------------
+2026-07-14 10:48:24.004 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - Process 'mvn allure:report' finished with exit code: 0
+2026-07-14 10:48:24.004 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - Launching Allure serving server...
+2026-07-14 10:48:24.004 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - Starting ProcessBuilder for goal: 'allure:serve' with command: cmd.exe /c mvn allure:serve
+2026-07-14 10:48:24.012 [main] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - Asynchronous background daemon started for 'mvn allure:serve'
+2026-07-14 10:48:24.929 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Scanning for projects...
+2026-07-14 10:48:25.021 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] 
+2026-07-14 10:48:25.021 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] --------------------------< org.example:TAF >---------------------------
+2026-07-14 10:48:25.021 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Building TAF 1.0-SNAPSHOT
+2026-07-14 10:48:25.021 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO]   from pom.xml
+2026-07-14 10:48:25.021 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] --------------------------------[ jar ]---------------------------------
+2026-07-14 10:48:25.026 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] 
+2026-07-14 10:48:25.026 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] --- allure:2.12.0:serve (default-cli) @ TAF ---
+2026-07-14 10:48:25.718 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Allure installation directory C:\Users\Jack\IdeaProjects\TAF/.allure
+2026-07-14 10:48:25.718 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Try to finding out allure 2.24.0
+2026-07-14 10:48:25.718 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Generate Allure report (serve) with version 2.24.0
+2026-07-14 10:48:25.718 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Generate Allure report to C:\Users\Jack\IdeaProjects\TAF\target\site/allure-maven-plugin
+2026-07-14 10:48:25.718 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Found results directory C:\Users\Jack\IdeaProjects\TAF\target\allure-results
+2026-07-14 10:48:25.727 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Can't find information about categories
+2026-07-14 10:48:25.792 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] [INFO] Generate report to C:\Users\Jack\IdeaProjects\TAF\target\site\allure-maven-plugin
+2026-07-14 10:48:26.037 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] Generating report to temp directory...
+2026-07-14 10:48:26.938 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] Report successfully generated to C:\Users\Jack\AppData\Local\Temp\1768107485354984903\allure-report
+2026-07-14 10:48:26.938 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] Starting web server...
+2026-07-14 10:48:26.948 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] 2026-07-14 10:48:26.947:INFO::main: Logging initialized @1093ms to org.eclipse.jetty.util.log.StdErrLog
