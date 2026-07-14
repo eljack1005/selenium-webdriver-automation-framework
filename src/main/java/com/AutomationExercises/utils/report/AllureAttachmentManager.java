@@ -1,59 +1,81 @@
 package com.AutomationExercises.utils.report;
 
 import com.AutomationExercises.utils.exceptions.FrameworkException;
+import com.AutomationExercises.utils.mediaCapture.ScreenshotManager;
 import io.qameta.allure.Attachment;
-import org.openqa.selenium.OutputType;
-import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+
 /**
- * Utility class handling runtime attachments (screenshots, logs) to the Allure report during test execution.
+ * Bridge between TestNG/Allure and the media capture package.
+ * Responsible strictly for making attachments visible in Allure Reports.
  */
 public final class AllureAttachmentManager {
 
     private static final Logger log = LoggerFactory.getLogger(AllureAttachmentManager.class);
 
-    // Prevent instantiation
     private AllureAttachmentManager() {}
 
     /**
-     * Captures a full-page screenshot using TakesScreenshot and attaches it to the Allure report.
+     * Captures a full-page screenshot using ScreenshotManager and attaches it to Allure.
      *
-     * @param name   The attachment name in the Allure report
-     * @param driver The WebDriver instance
+     * @param name   Attachment name
+     * @param driver WebDriver instance
      * @return Raw screenshot byte array
-     * @throws FrameworkException if the driver is null or screenshot capture fails
      */
     @Attachment(value = "{0}", type = "image/png")
     public static byte[] attachScreenshot(String name, WebDriver driver) {
-        if (driver == null) {
-            String errorMsg = "WebDriver instance is null; cannot capture screenshot for: " + name;
+        log.info("Requesting Allure screenshot attachment: '{}'", name);
+        try {
+            byte[] screenshot = ScreenshotManager.captureFullPageAsBytes(driver);
+            log.info("Screenshot '{}' attached to Allure successfully", name);
+            return screenshot;
+        } catch (FrameworkException e) {
+            log.error("Failed to attach screenshot '{}' to Allure due to media capture exception", name, e);
+            throw e;
+        }
+    }
+
+    /**
+     * Grabs a recorded video file using Java NIO and attaches it to Allure.
+     *
+     * @param videoPath Location of the video file
+     * @return Raw video byte array
+     */
+    @Attachment(value = "Test Video", type = "video/mp4")
+    public static byte[] attachVideo(String videoPath) {
+        log.info("Requesting Allure video attachment from path: '{}'", videoPath);
+        if (videoPath == null) {
+            String errorMsg = "Video path is null; cannot attach video to Allure";
             log.error(errorMsg);
             throw new FrameworkException(errorMsg);
         }
         try {
-            byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
-            log.info("Successfully captured and attached screenshot: '{}'", name);
-            return screenshot;
-        } catch (Exception e) {
-            String errorMsg = "Failed to capture screenshot for Allure attachment: " + name;
+            byte[] videoBytes = Files.readAllBytes(Paths.get(videoPath));
+            log.info("Video from path '{}' attached to Allure successfully (size: {} bytes)", videoPath, videoBytes.length);
+            return videoBytes;
+        } catch (IOException | SecurityException e) {
+            String errorMsg = "Failed to read video file for Allure attachment at path: " + videoPath;
             log.error(errorMsg, e);
             throw new FrameworkException(errorMsg, e);
         }
     }
 
     /**
-     * Attaches a custom text log to the Allure report.
+     * Attaches a custom text log to Allure.
      *
-     * @param name    The attachment name in the Allure report
-     * @param message The custom text step or payload contents
-     * @return Attached message String
+     * @param name    Attachment name
+     * @param message Text contents
+     * @return Message string
      */
     @Attachment(value = "{0}", type = "text/plain")
     public static String attachTextLog(String name, String message) {
-        log.info("Successfully attached text log to Allure report: '{}'", name);
+        log.info("Attaching text log '{}' to Allure", name);
         return message;
     }
 }

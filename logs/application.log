@@ -64,3 +64,22 @@
 2026-07-14 10:48:26.938 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] Report successfully generated to C:\Users\Jack\AppData\Local\Temp\1768107485354984903\allure-report
 2026-07-14 10:48:26.938 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] Starting web server...
 2026-07-14 10:48:26.948 [allure-serve-stream-reader] INFO  com.AutomationExercises.utils.report.AllureReportGenerator - [Allure Serve Output] 2026-07-14 10:48:26.947:INFO::main: Logging initialized @1093ms to org.eclipse.jetty.util.log.StdErrLog
+2026-07-14 11:10:21.590 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Requesting Allure screenshot attachment: 'BridgeScreenshotTest'
+2026-07-14 11:10:21.591 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting full-page screenshot capture
+2026-07-14 11:10:21.592 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Full-page screenshot successfully captured (size: 3 bytes)
+2026-07-14 11:10:21.592 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Screenshot 'BridgeScreenshotTest' attached to Allure successfully
+2026-07-14 11:10:21.593 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Attaching text log 'LogName' to Allure
+2026-07-14 11:10:21.594 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Requesting Allure video attachment from path: 'target\videos\temp_bridge.avi'
+2026-07-14 11:10:21.595 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Video from path 'target\videos\temp_bridge.avi' attached to Allure successfully (size: 3 bytes)
+2026-07-14 11:10:21.628 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting specific WebElement screenshot capture
+2026-07-14 11:10:21.628 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - WebElement screenshot successfully captured (size: 4 bytes)
+2026-07-14 11:10:21.636 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting specific WebElement screenshot capture
+2026-07-14 11:10:21.637 [main] ERROR com.AutomationExercises.utils.mediaCapture.ScreenshotManager - WebElement is null; cannot capture element screenshot
+2026-07-14 11:10:21.640 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting full-page screenshot capture
+2026-07-14 11:10:21.640 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Full-page screenshot successfully captured (size: 4 bytes)
+2026-07-14 11:10:21.643 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting full-page screenshot capture
+2026-07-14 11:10:21.643 [main] ERROR com.AutomationExercises.utils.mediaCapture.ScreenshotManager - WebDriver instance is null; cannot capture full-page screenshot
+2026-07-14 11:10:21.647 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Starting screen recording for test: TestRecordingRun
+2026-07-14 11:10:21.801 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording started successfully. Video will be saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\TestRecordingRun.avi
+2026-07-14 11:10:22.302 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Stopping screen recording
+2026-07-14 11:10:22.354 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording stopped successfully. Saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\TestRecordingRun.avi
