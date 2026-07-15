@@ -83,3 +83,141 @@
 2026-07-14 11:10:21.801 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording started successfully. Video will be saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\TestRecordingRun.avi
 2026-07-14 11:10:22.302 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Stopping screen recording
 2026-07-14 11:10:22.354 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording stopped successfully. Saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\TestRecordingRun.avi
+2026-07-14 12:32:57.417 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Starting test: testDummyLifecycle
+2026-07-14 12:32:57.419 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: config.properties
+2026-07-14 12:32:57.419 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: config.properties
+2026-07-14 12:32:57.419 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: grid.properties
+2026-07-14 12:32:57.419 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: grid.properties
+2026-07-14 12:32:57.420 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: waits.properties
+2026-07-14 12:32:57.420 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: waits.properties
+2026-07-14 12:32:57.420 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: db.properties
+2026-07-14 12:32:57.420 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: db.properties
+2026-07-14 12:32:57.420 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Video recording is enabled. Starting screen capture...
+2026-07-14 12:32:57.422 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Starting screen recording for test: testDummyLifecycle
+2026-07-14 12:32:57.551 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording started successfully. Video will be saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:32:57.552 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - ✅ PASS: testDummyLifecycle
+2026-07-14 12:32:57.552 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Stopping screen recording
+2026-07-14 12:32:57.662 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording stopped successfully. Saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:32:57.662 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Successfully deleted video file for passed test: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:32:57.666 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Starting test: testDummyLifecycle
+2026-07-14 12:32:57.666 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Video recording is enabled. Starting screen capture...
+2026-07-14 12:32:57.667 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Starting screen recording for test: testDummyLifecycle
+2026-07-14 12:32:57.670 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording started successfully. Video will be saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:32:57.674 [main] ERROR com.AutomationExercises.customListener.TestExecutionListener - ❌ FAIL: testDummyLifecycle
+java.lang.RuntimeException: Simulated Failure Exception
+	at com.AutomationExercises.tests.TestExecutionListenerTest.lambda$testListenerTestStartSuccessAndFailureLifecycle$1(TestExecutionListenerTest.java:70)
+	at jdk.proxy2/jdk.proxy2.$Proxy24.getThrowable(Unknown Source)
+	at com.AutomationExercises.customListener.TestExecutionListener.onTestFailure(TestExecutionListener.java:100)
+	at com.AutomationExercises.tests.TestExecutionListenerTest.testListenerTestStartSuccessAndFailureLifecycle(TestExecutionListenerTest.java:104)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-14 12:32:57.675 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Capturing failure screenshot for test: testDummyLifecycle
+2026-07-14 12:32:57.677 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Requesting Allure screenshot attachment: 'testDummyLifecycle'
+2026-07-14 12:32:57.677 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting full-page screenshot capture
+2026-07-14 12:32:57.677 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Full-page screenshot successfully captured (size: 3 bytes)
+2026-07-14 12:32:57.678 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Screenshot 'testDummyLifecycle' attached to Allure successfully
+2026-07-14 12:32:57.678 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Stopping screen recording
+2026-07-14 12:32:57.770 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording stopped successfully. Saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:32:57.771 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Attaching failure video recording: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:32:57.771 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Requesting Allure video attachment from path: 'C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi'
+2026-07-14 12:32:57.771 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Video from path 'C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi' attached to Allure successfully (size: 340 bytes)
+2026-07-14 12:33:45.238 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Suite started: MockSuite
+2026-07-14 12:33:45.239 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Suite finished: MockSuite
+2026-07-14 12:33:45.239 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Generating Allure environment file...
+2026-07-14 12:33:45.240 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: config.properties
+2026-07-14 12:33:45.241 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: config.properties
+2026-07-14 12:33:45.241 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: grid.properties
+2026-07-14 12:33:45.241 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: grid.properties
+2026-07-14 12:33:45.241 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: waits.properties
+2026-07-14 12:33:45.241 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: waits.properties
+2026-07-14 12:33:45.241 [main] INFO  com.AutomationExercises.utils.ConfigManager - Attempting to load configuration file: db.properties
+2026-07-14 12:33:45.242 [main] INFO  com.AutomationExercises.utils.ConfigManager - Successfully loaded configuration file into memory: db.properties
+2026-07-14 12:33:45.246 [main] INFO  com.AutomationExercises.utils.report.AllureEnvironmentManager - Allure environment properties successfully saved at: C:\Users\Jack\IdeaProjects\TAF\target\allure-results\environment.properties
+2026-07-14 12:33:45.299 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Starting test: testDummyLifecycle
+2026-07-14 12:33:45.299 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Video recording is enabled. Starting screen capture...
+2026-07-14 12:33:45.300 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Starting screen recording for test: testDummyLifecycle
+2026-07-14 12:33:45.479 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording started successfully. Video will be saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:33:45.479 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - ✅ PASS: testDummyLifecycle
+2026-07-14 12:33:45.480 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Stopping screen recording
+2026-07-14 12:33:45.588 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording stopped successfully. Saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:33:45.588 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Successfully deleted video file for passed test: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:33:45.592 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Starting test: testDummyLifecycle
+2026-07-14 12:33:45.592 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Video recording is enabled. Starting screen capture...
+2026-07-14 12:33:45.592 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Starting screen recording for test: testDummyLifecycle
+2026-07-14 12:33:45.600 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording started successfully. Video will be saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:33:45.600 [main] ERROR com.AutomationExercises.customListener.TestExecutionListener - ❌ FAIL: testDummyLifecycle
+java.lang.RuntimeException: Simulated Failure Exception
+	at com.AutomationExercises.tests.TestExecutionListenerTest.lambda$2(TestExecutionListenerTest.java:70)
+	at jdk.proxy2/jdk.proxy2.$Proxy25.getThrowable(Unknown Source)
+	at com.AutomationExercises.customListener.TestExecutionListener.onTestFailure(TestExecutionListener.java:100)
+	at com.AutomationExercises.tests.TestExecutionListenerTest.testListenerTestStartSuccessAndFailureLifecycle(TestExecutionListenerTest.java:104)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-14 12:33:45.602 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Capturing failure screenshot for test: testDummyLifecycle
+2026-07-14 12:33:45.603 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Requesting Allure screenshot attachment: 'testDummyLifecycle'
+2026-07-14 12:33:45.604 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Requesting full-page screenshot capture
+2026-07-14 12:33:45.604 [main] INFO  com.AutomationExercises.utils.mediaCapture.ScreenshotManager - Full-page screenshot successfully captured (size: 3 bytes)
+2026-07-14 12:33:45.604 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Screenshot 'testDummyLifecycle' attached to Allure successfully
+2026-07-14 12:33:45.604 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Stopping screen recording
+2026-07-14 12:33:45.697 [main] INFO  com.AutomationExercises.utils.mediaCapture.VideoRecorderManager - Screen recording stopped successfully. Saved at: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:33:45.697 [main] INFO  com.AutomationExercises.customListener.TestExecutionListener - Attaching failure video recording: C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi
+2026-07-14 12:33:45.697 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Requesting Allure video attachment from path: 'C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi'
+2026-07-14 12:33:45.698 [main] INFO  com.AutomationExercises.utils.report.AllureAttachmentManager - Video from path 'C:\Users\Jack\IdeaProjects\TAF\target\videos\testDummyLifecycle.avi' attached to Allure successfully (size: 340 bytes)
