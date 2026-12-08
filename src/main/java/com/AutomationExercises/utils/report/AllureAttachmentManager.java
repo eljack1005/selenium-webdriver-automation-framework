@@ -32,7 +32,7 @@ public final class AllureAttachmentManager {
     public static byte[] attachScreenshot(String name, WebDriver driver) {
         log.info("Requesting Allure screenshot attachment: '{}'", name);
         try {
-            byte[] screenshot = ScreenshotManager.captureFullPageAsBytes(driver);
+            byte[] screenshot = ScreenshotManager.captureFullPageAsBytes(driver, name);
             log.info("Screenshot '{}' attached to Allure successfully", name);
             return screenshot;
         } catch (FrameworkException e) {
